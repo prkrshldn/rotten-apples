@@ -38,6 +38,6 @@ function songList(button) {
 
 function apiDoc(button) {
   button.addEventListener('click', () => {
-    window.location.href = 'https://rottenapple-api.up.railway.app/docs'
+    window.location.href = 'https://rottenapples-api.fastapicloud.dev/docs'
   })
 }
